@@ -10,7 +10,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text className="text-xl font-bold text-blue-500">Welcome to Estate</Text>
+      <Text className="text-xl font-bold font-rubik text-3xl my-10">Welcome to Estate</Text>
       <Link href={"/sign-in"}>Sign In</Link>
       <Link href={"/explore"}>explore</Link>
       <Link href={"/profile"}>Profile</Link>
