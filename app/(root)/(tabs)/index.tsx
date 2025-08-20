@@ -1,5 +1,5 @@
 import { Link } from "expo-router";
-import { View } from "react-native";
+import { Text, View } from "react-native";
 
 export default function Index() {
   return (
@@ -10,6 +10,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
+      <Text className="text-xl font-bold text-blue-500">Welcome to Estate</Text>
       <Link href={"/sign-in"}>Sign In</Link>
       <Link href={"/explore"}>explore</Link>
       <Link href={"/profile"}>Profile</Link>
